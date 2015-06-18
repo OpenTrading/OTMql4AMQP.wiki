@@ -17,5 +17,7 @@ Please file any bugs in the
 
 * [[FrontPage]]
 
+* [[TitleIndex]]
+
 ----
 Please format wiki pages as Creole. http://wikicreole.org/
