@@ -32,21 +32,30 @@ the Windows version, and the AMQP server version and version of the Pika.**
 This code in known to run under Linux Wine (1.7.x), so this project
 bridges Metatrader to RabbitMQ under Linux.
 
-### Installation
+=== Installation
 
-For the moment there is no installer: just "git clone" or download the
+For the moment there is no installer: just {{{git clone}}} or download the
 zip from github.com and unzip into an empty directory. Then recursively copy
 the folder MQL4 over the MQL4 folder of your Metatrader installation. It will
 not overwrite any Mt4 system files; if it overwrites any OTMql4Py files,
-the files are in fact identical (e.g. __init__.py).
+the files are in fact identical (e.g. {{{__init__.py}}}).
 
-### Project
+Attach the
+[[OTPyTestPikaEA.mq4|https://github.com/OpenTrading/OTMql4AMQP/raw/master/MQL4/Experts/OTMql4/OTPyTestPikaEA.mq4]]
+EA to a chart and make sure it's working; look at the Experts log in Mt4
+to see messages of success.
 
-Please file any bugs in the issue tracker:
-https://github.com/OpenTrading/OTMql4AMQP/issues
+Look at the {{{OnTick}} and {{{OnTimer}}} functions of {{{OTPyTestPikaEA.mq4}}}
+to see how the EA works to send and receive messages from
+[[OTCmd2|https://github.com/OpenTrading/OpenTrader/wiki/DocOTCmd2]].
+
+=== Project
+
+Please file any bugs in the 
+[[issue tracker|https://github.com/OpenTrading/OTMql4AMQP/issues]].
 
 Use the Wiki to start topics for discussion:
-https://github.com/OpenTrading/OTMql4AMQP/wiki
+https://github.com/OpenTrading/OTMql4AMQP/wiki/Home
 It's better to use the wiki for knowledge capture, and then we can pull
 the important pages back into the documentation in the share/doc directory.
 You will need to be signed into github.com to see or edit in the wiki.
