@@ -1,15 +1,15 @@
 == Rabbit4Mt4
 
-There's a problem with the current approach of using [[OTMql4AMQP]] which is
+There's a problem with the current approach of using [[OTMql4AMQP|Home]] which is
 [[RoundTripping|https://github.com/OpenTrading/OTMql4AMQP/wiki/RoundTripping]]:
-Mt4 can call Python in [[OTMql4AMQP]], but Python can't call Mt4.
+Mt4 can call Python in [[OTMql4AMQP|Home]], but Python can't call Mt4.
 
 This costs us up to 10 seconds per call to Mt4, unless we speed up the
 timer events, which may add to the load on Mt4.
 
 * first we need to measure the load on Mt4 for decreasing the timer period.
 
-Another approach is to replace [[OTMql4AMQP]] in Mt4 with something like
+Another approach is to replace [[OTMql4AMQP|Home]] in Mt4 with something like
 https://github.com/femtotrader/rabbit4mt4/
 Then OpenTrader would be speaking to Mt4 over RabbitMQ without the poll into Python.
 
